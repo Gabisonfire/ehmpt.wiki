@@ -43,6 +43,9 @@ http://imgur.com/M54fJ6S
 You should see the new snapshot in the treeview.
 http://imgur.com/udXXiEF
 
+If you encounter any error during the import, make sure that the first line in the csv contains all the attributes needed, if not, reimport it from EHMAssistant.
+Also make sure that the values are all seperated by a semi-column(;) and not by a comma. This depends usually on your system settings.
+
 ### Changing the resolution
 - Open the ehmpt.config file with notepad.
 - Change the values in (1600 and 900) to fit the size you need.
