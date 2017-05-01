@@ -46,5 +46,5 @@ http://imgur.com/udXXiEF
 ### Changing the resolution
 - Open the ehmpt.config file with notepad.
 - Change the values in (1600 and 900) to fit the size you need.
-  <add key="width" value="1600"/>
-  <add key="height" value="900"/>
+>   <add key="width" value="1600"/>
+>   <add key="height" value="900"/>
